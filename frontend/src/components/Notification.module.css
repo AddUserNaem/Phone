@@ -1,0 +1,15 @@
+.success {
+	color: green;
+	background: #ccffcc;
+	border: 1px solid green;
+	padding: 1rem;
+	margin-bottom: 1rem;
+}
+
+.error {
+	color: red;
+	background: #ffcccc;
+	border: 1px solid red;
+	padding: 1rem;
+	margin-bottom: 1rem;
+}
